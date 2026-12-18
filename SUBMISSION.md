@@ -1,0 +1,3 @@
+# Submit pack (Cortensor Hackathon #5, DoraHacks)
+Pool $1,150 in COR / 5 places ($500/$300/$200/$100/$50, half liquid, half 1-month staking lock). Deadline reports conflict: DoraHacks mirrors show 19 Dec 2026 07:59 UTC = 14:59 WIB; treat that as deadline and verify on https://dorahacks.io/hackathon/2418/detail in parent browser before submitting.
+Requirements per Cortensor docs: OpenMinion SDK workflow explanation, public repo, 1-5 min demo video, Building Blocks Tested note. Remaining: wire real OpenMinion SDK if access granted (adapter is ready), record demo video, submit BUIDL on DoraHacks. Do not claim SDK usage that did not happen; state adapter status honestly.
